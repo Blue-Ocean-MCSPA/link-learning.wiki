@@ -90,7 +90,7 @@ export default async function handler(req, res) {
 
 ### Deployment Details
 
-For the deployment of our database, we utilized [Render](https://render.com/), a platform that simplifies the deployment process.
+For the deployment of our database, we utilized [Vercel](https://vercel.com/), a platform that simplifies the deployment process.
 
 ## Documentation
 #### The link below has a mini guide on how to use and set up routes using Next JS
@@ -123,3 +123,8 @@ For the deployment of our database, we utilized [Render](https://render.com/), a
 
 * Filing:
      - API endpoint files are located within the 'pages/api' directory, located within the root directory. 
+
+#### Dashboards:
+* Instructor Dashboard:
+     - .
+     - .
